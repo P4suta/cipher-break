@@ -5,7 +5,7 @@ ghc = "asdf:mise-plugins/mise-ghcup"
 
 [tools]
 ghc = "9.14.1"
-cabal = "3.16.1.0"
+cabal = "3.18.2+0"
 
 [tools."github:Z3Prover/z3"]
 version = "z3-5.1.0"
